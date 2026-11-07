@@ -5,7 +5,7 @@ events:
     #location: "Wapenplein"
     #location: "Zeedijk"
   - date: "2026-11-07"
-    location: "Wapenplein"
+    location: "Zeedijk"
   - date: "2026-11-14"
     location: "Wapenplein"
   - date: "2026-11-21"
