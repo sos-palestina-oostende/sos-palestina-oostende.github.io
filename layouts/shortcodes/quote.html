@@ -6,11 +6,12 @@
         <div class="text-brown-dark/90 italic font-serif leading-relaxed text-sm sm:text-base border-l-2 border-olive-soft/30 pl-4 my-1">
             {{ .Inner | markdownify }}
         </div>
-        {{ if or (.Get "auteur") (.Get "boek") }}
+        {{ if or (.Get "auteur") (.Get "boek") (.Get "bron") }}
         <div class="mt-4 text-xs text-brown-dark font-sans">
             {{ with .Get "auteur" }}<span class="font-bold text-olive-soft">{{ . }}</span>{{ end }}
             {{ if and (.Get "auteur") (.Get "boek") }} &mdash; {{ end }}
             {{ with .Get "boek" }}<cite class="italic text-brown-dark/70">{{ . }}</cite>{{ end }}
+            {{ with .Get "bron" }}<span class="text-brown-dark/60"> ({{ with $.Get "bron_url" }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="underline hover:text-olive-soft transition-colors">{{ $.Get "bron" }}</a>{{ else }}{{ . }}{{ end }})</span>{{ end }}
         </div>
         {{ end }}
     </div>
